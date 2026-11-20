@@ -26,7 +26,7 @@ const reportButton = {
   infoHash: '45663750e9b732b4737a62ea57797ddb1718186a', //i have got a 10 inch penis 69420 to SHA-1
   fileIdx: 2,
   behaviorHints: {
-    bingeGroup: 'aiostreamsfortheweebsstable.midnightignite.me|no service|false|1080p|BluRay|HEVC|AAC|10bit|English',
+    bingeGroup: '',
     filename: 'report-broken.mkv',
     videoSize: 1331439862
   }

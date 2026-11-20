@@ -112,9 +112,10 @@ const findBestStream = async function(streams) {
     console.log(
         `Best stream: ${bestStream.name} (${bestStream.infoHash}) with ${bestPeers} peers`
     );
-
+    bestStream.behaviorHints.bingeGroup = 'OnlyStream'
     bestStream.name = "⭐ OnlyStream Recommended\n" + bestStream.name;
     lastStream = bestStream
+    
     return bestStream;
 };
 const getLastStream = function() {
